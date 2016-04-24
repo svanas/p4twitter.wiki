@@ -54,3 +54,8 @@ We're not going to repeat everything about Perforce triggers here, but you easil
 p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=Administrator p4passwd=*** changelist=%changelist%"
 ```
 This example above breaks down to this:
+```
+p4twitter	the name of the trigger.
+change-commit	trigger type. change-commit is a changelist submission trigger that will execute after changelist commit.
+//depot/...	a file pattern in depot syntax. when a user submits a changelist that contains any files that match this file pattern, this trigger is executed.
+"p4twitter.exe"	the command for the Perforce server to run. must be quoted. please make sure to include *all* the command-line parameters and the %changelist% variable.
