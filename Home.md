@@ -51,6 +51,6 @@ In addition to the above, p4twitter expects a command-line parameter named `chan
 
 We're not going to repeat everything about Perforce triggers here, but you easily create a Perforce trigger via the `p4 triggers` command. Here's an example:
 
-```p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=Administrator p4passwd=*** changelist=%changelist%"```
+> `p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=Administrator p4passwd=*** changelist=%changelist%"`
 
 This example above breaks down to this:
