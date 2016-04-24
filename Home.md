@@ -59,7 +59,7 @@ This example above breaks down to this:
 > the name of the trigger.
 
 `change-commit`
-> trigger type. `change-commit` is a changelist submission trigger that will execute after changelist commit.
+> trigger type. `change-commit` is a trigger that will execute after your commit.
 
 `//depot/...`
 > a file pattern in depot syntax. when a user submits a changelist that contains any files that match this file pattern, this trigger is executed.
