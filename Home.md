@@ -31,10 +31,12 @@ Note: `p4twitter /authorize` is a one-time procedure. If successful, it will pro
 ## What are the p4twitter command-line parameters?
 
 p4twitter expects the following command-line parameters:
-
 ```
 oauth_token         your OAuth Access Token
 oauth_token_secret  your OAuth Access Token Secret
 p4user              your Perforce username (probably Administrator)
 p4passwd            your Perforce password (probably the Administrator password)
 ```
+In addition to the above, p4twitter expects a _changelist_ command-line parameter, but this is provided by the Perforce server itself via the `%changelist%` variable:
+
+`p4twitter changelist=%changelist%`
