@@ -18,7 +18,7 @@ p4twitter is Windows-only.
 
 ## How do I set this thing up?
 
-Before p4twitter can "tweet" on your behalf, you need to authorize it (basically, you will need to allow p4twitter to access your Twitter account)
+Before p4twitter can "tweet" on your behalf, you need to authorize it (basically, you will need to allow p4twitter to access your Twitter account):
 
 `p4twitter /authorize`
 
