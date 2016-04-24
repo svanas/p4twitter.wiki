@@ -40,3 +40,15 @@ p4passwd            your Perforce password (probably the Administrator password)
 In addition to the above, p4twitter expects a command-line parameter named `changelist`, but this is provided by the Perforce server itself via the `%changelist%` variable:
 
 `p4twitter changelist=%changelist%`
+
+## How do I install p4twitter?
+
+1. Copy p4twitter.exe to your Perforce server directory (probably _C:\Program Files\Perforce_)
+1. Authorize p4twitter (via the `/authorize` command-line argument) so that p4twitter can access your Twitter account and "tweet" on your behalf.
+1. Create a new Perforce trigger (click [here](http://www.perforce.com/perforce/doc.082/manuals/p4sag/06_scripting.html) for more info on Perforce triggers).
+
+We're not going to repeat everything about Perforce triggers here, but you easily create a Perforce trigger via the `p4 triggers` command. Here's an example:
+
+```p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=Administrator p4passwd=*** changelist=%changelist%"```
+
+This example above breaks down to this:
