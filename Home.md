@@ -37,6 +37,6 @@ oauth_token_secret  your OAuth Access Token Secret
 p4user              your Perforce username (probably Administrator)
 p4passwd            your Perforce password (probably the Administrator password)
 ```
-In addition to the above, p4twitter expects a _changelist_ command-line parameter, but this is provided by the Perforce server itself via the `%changelist%` variable:
+In addition to the above, p4twitter expects a command-line parameter named `changelist`, but this is provided by the Perforce server itself via the `%changelist%` variable:
 
 `p4twitter changelist=%changelist%`
