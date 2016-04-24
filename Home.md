@@ -56,7 +56,7 @@ p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_s
 This example above breaks down to this:
 
 `p4twitter`  
-  the name of the trigger.
+    the name of the trigger.  
 `change-commit`  
   trigger type. `change-commit` is a changelist submission trigger that will execute after changelist commit.
 `//depot/...`  
