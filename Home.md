@@ -74,3 +74,5 @@ Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending t
 ### Is p4twitter free?
 
 Yes, p4twitter is freeware but unsupported. Use at your own risc.
+___
+Copyright © 2010 [Stefan van As](https://nl.linkedin.com/in/svanas). All rights reserved. p4twitter is unsupported, but you're welcome to send us your comments.
