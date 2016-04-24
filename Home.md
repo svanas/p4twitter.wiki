@@ -2,7 +2,7 @@ Welcome to p4twitter!
 
 ### What is p4twitter?
 
-p4twitter is a command-line utility that will publish your Perforce commits to Twitter.
+p4twitter is a command-line utility that will publish the description of your Perforce commits to Twitter.
 
 Because tweets are text-based posts of up to 140 bytes in length, Twitter is an excellent channel to publish your commits to your target audience.
 
