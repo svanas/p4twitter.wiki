@@ -45,7 +45,7 @@ In addition to the above, p4twitter expects a command-line parameter named `chan
 
 ### How do I install p4twitter?
 
-1. Copy p4twitter.exe to your Perforce server directory (probably _C:\Program Files\Perforce_)
+1. Unzip [p4twitter.zip](https://github.com/svanas/p4twitter/archive/master.zip) to your Perforce server directory (probably _C:\Program Files\Perforce_)
 1. Authorize p4twitter (via the `/authorize` command-line argument) so that p4twitter can access your Twitter account and "tweet" on your behalf.
 1. Create a new Perforce trigger (click [here](http://www.perforce.com/perforce/doc.082/manuals/p4sag/06_scripting.html) for more info on Perforce triggers).
 
