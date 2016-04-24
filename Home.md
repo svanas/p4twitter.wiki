@@ -6,7 +6,7 @@ p4twitter is a command-line utility that will publish the description of your Pe
 
 Because tweets are text-based posts of up to 140 bytes in length, Twitter is an excellent channel to publish your commits to your target audience.
 
-Click here to download p4twitter (version 2.0 released on October 12, 2010)
+Click [here](https://github.com/svanas/p4twitter/archive/master.zip) to download p4twitter (version 2.0 released on October 12, 2010)
 
 ### What is Perforce?
 
