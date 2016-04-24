@@ -62,7 +62,7 @@ This example above breaks down to this:
 > trigger type. `change-commit` is a trigger that will execute after your commit.
 
 `//depot/...`
-> a file pattern in depot syntax. when a user submits a changelist that contains any files that match this file pattern, this trigger is executed.
+> a file pattern in depot syntax. when a dev commits a change that contains any files that match this file pattern, this trigger is executed.
 
 ```
 "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=*** p4passwd=*** changelist=%changelist%"
