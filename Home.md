@@ -51,7 +51,7 @@ In addition to the above, p4twitter expects a command-line parameter named `chan
 
 We're not going to repeat everything about Perforce triggers here, but you easily create a Perforce trigger via the `p4 triggers` command. Here's an example:
 ```
-p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=Administrator p4passwd=*** changelist=%changelist%"
+p4twitter change-commit //depot/... "p4twitter.exe oauth_token=*** oauth_token_secret=*** p4user=*** p4passwd=*** changelist=%changelist%"
 ```
 This example above breaks down to this:
 
@@ -69,7 +69,7 @@ This example above breaks down to this:
 ```
 > the command for the Perforce server to run. must be quoted. please make sure to include **all** the command-line parameters **and** the `%changelist%` variable.
 
-Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending the changelist description to Twitter fails for whatever reason (in other words: changelist submission should always succeed regardless of the p4twitter result).
+Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending your commit to Twitter fails for whatever reason. We're doing this because your commit should ALWAYS succeed (regardless of the p4twitter result).
 
 ### Is p4twitter free?
 
