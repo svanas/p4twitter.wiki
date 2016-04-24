@@ -28,7 +28,7 @@ Before p4twitter can "tweet" on your behalf, you need to authorize it (basically
 1. enter this PIN into the p4twitter console
 1. p4twitter will provide you with your OAuth Access Token (see below)
 
-Note: `p4twitter /authorize` is a one-time procedure. If successful, it will provide you with your OAuth Access Token (see below) and you do not have to execute this again (unless you need to authorize another Twitter account, of course).
+Note: `p4twitter /authorize` is a one-time procedure. If successful, it will provide you with your OAuth Access Token (see below) and you do not have to execute this again (unless you need to authorize another Twitter account).
 
 ### What are the p4twitter command-line parameters?
 
