@@ -1,4 +1,4 @@
-Welcome to the p4twitter!
+Welcome to p4twitter!
 
 ## What is p4twitter?
 
