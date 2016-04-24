@@ -1,6 +1,6 @@
 Welcome to p4twitter!
 
-## What is p4twitter?
+### What is p4twitter?
 
 p4twitter is a command-line utility that will publish your Perforce commits to Twitter.
 
@@ -8,15 +8,15 @@ Because tweets are text-based posts of up to 140 bytes in length, Twitter is an 
 
 Click here to download p4twitter (version 2.0 released on October 12, 2010)
 
-## What is Perforce?
+### What is Perforce?
 
 [Perforce](http://www.perforce.com/) is a [version control system](http://en.wikipedia.org/wiki/Revision_control).
 
-## What operating systems do you support?
+### What operating systems do you support?
 
 p4twitter is Windows-only.
 
-## How do I set this thing up?
+### How do I set this thing up?
 
 Before p4twitter can "tweet" on your behalf, you need to authorize it (basically, you will need to allow p4twitter to access your Twitter account):
 
@@ -30,7 +30,7 @@ Before p4twitter can "tweet" on your behalf, you need to authorize it (basically
 
 Note: `p4twitter /authorize` is a one-time procedure. If successful, it will provide you with your OAuth Access Token (see below) and you do not have to execute this again (unless you need to authorize another Twitter account, of course).
 
-## What are the p4twitter command-line parameters?
+### What are the p4twitter command-line parameters?
 
 p4twitter expects the following command-line parameters:
 ```
@@ -43,7 +43,7 @@ In addition to the above, p4twitter expects a command-line parameter named `chan
 
 `p4twitter changelist=%changelist%`
 
-## How do I install p4twitter?
+### How do I install p4twitter?
 
 1. Copy p4twitter.exe to your Perforce server directory (probably _C:\Program Files\Perforce_)
 1. Authorize p4twitter (via the `/authorize` command-line argument) so that p4twitter can access your Twitter account and "tweet" on your behalf.
@@ -69,6 +69,6 @@ This example above breaks down to this:
 
 Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending the changelist description to Twitter fails for whatever reason (in other words: changelist submission should always succeed regardless of the p4twitter result).
 
-## Is p4twitter free?
+### Is p4twitter free?
 
 Yes, p4twitter is freeware but unsupported. Use at your own risc.
