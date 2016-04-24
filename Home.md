@@ -66,3 +66,5 @@ This example above breaks down to this:
 
 `"p4twitter.exe"`
 > the command for the Perforce server to run. must be quoted. please make sure to include **all** the command-line parameters **and** the `%changelist%` variable.
+
+Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending the changelist description to Twitter fails for whatever reason (in other words: changelist submission should always succeed regardless of the p4twitter result).
