@@ -27,3 +27,12 @@ Before p4twitter can "tweet" on your behalf, you need to authorize it (basically
 5. p4twitter will provide you with your OAuth Access Token (see below)
 
 Note: `p4twitter /authorize` is a one-time procedure. If successful, it will provide you with your OAuth Access Token (see below) and you do not have to execute this again (unless you need to authorize another Twitter account, of course).
+
+## What are the p4twitter command-line parameters?
+
+p4twitter expects the following command-line parameters:
+
+`oauth_token       ` your OAuth Access Token
+`oauth_token_secret` your OAuth Access Token Secret
+`p4user            ` your Perforce username (probably Administrator)
+`p4passwd          ` your Perforce password (probably the Administrator password)
