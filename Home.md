@@ -65,4 +65,4 @@ This example above breaks down to this:
 > a file pattern in depot syntax. when a user submits a changelist that contains any files that match this file pattern, this trigger is executed.
 
 `"p4twitter.exe"`
-> the command for the Perforce server to run. must be quoted. please make sure to include *all* the command-line parameters *and* the `%changelist%` variable.
+> the command for the Perforce server to run. must be quoted. please make sure to include **all** the command-line parameters **and** the `%changelist%` variable.
