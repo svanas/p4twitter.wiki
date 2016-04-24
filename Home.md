@@ -32,7 +32,7 @@ Note: `p4twitter /authorize` is a one-time procedure. If successful, it will pro
 
 p4twitter expects the following command-line parameters:
 
-`oauth_token       ` your OAuth Access Token  
-`oauth_token_secret` your OAuth Access Token Secret  
-`p4user            ` your Perforce username (probably Administrator)  
-`p4passwd          ` your Perforce password (probably the Administrator password)
+`oauth_token       :` your OAuth Access Token  
+`oauth_token_secret:` your OAuth Access Token Secret  
+`p4user            :` your Perforce username (probably Administrator)  
+`p4passwd          :` your Perforce password (probably the Administrator password)
