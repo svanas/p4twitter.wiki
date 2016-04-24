@@ -69,7 +69,7 @@ This example above breaks down to this:
 ```
 > the command for the Perforce server to run. must be quoted. please make sure to include **all** the command-line parameters **and** the `%changelist%` variable.
 
-Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending your commit to Twitter fails for whatever reason. We're doing this because your commit should ALWAYS succeed.
+Note: p4twitter will ALWAYS return an exit status of 0 (zero), even if sending the description of your commit to Twitter fails for whatever reason. We're doing this because your commit should ALWAYS succeed.
 
 ### Is p4twitter free?
 
